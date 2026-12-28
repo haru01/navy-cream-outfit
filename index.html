@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop The Look | The Effortless Navy &amp; Cream Chic</title>
+  <meta name="description" content="Shop the complete Navy and Cream Casual Chic outfit featuring a floral lace camisole, cream wide-leg jeans, white strappy flat sandals, and a gold mesh bracelet watch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-ivory: #F7F4EE;
+      --card-white: #FFFFFF;
+      --ink-black: #141414;
+      --navy-accent: #1D2948;
+      --navy-hover: #121A30;
+      --text-muted: #5A564F;
+      --border-soft: rgba(20, 20, 20, 0.08);
+      --shadow-soft: 0 12px 32px rgba(20, 20, 20, 0.06);
+      --shadow-card: 0 8px 24px rgba(20, 20, 20, 0.045);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--ink-black);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Amazon Associates Compliance Bar */
+    .disclosure-bar {
+      background-color: #EFECE4;
+      border-bottom: 1px solid var(--border-soft);
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      letter-spacing: 0.01em;
+      padding: 10px 16px;
+      text-align: center;
+    }
+
+    .container {
+      margin: 0 auto;
+      max-width: 960px;
+      padding: 28px 18px 56px;
+    }
+
+    /* Editorial Header */
+    .page-header {
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--text-muted);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .main-title {
+      color: var(--ink-black);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .sub-title {
+      color: var(--navy-accent);
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(0.88rem, 2.3vw, 1.05rem);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* Split Editorial Layout */
+    .editorial-grid {
+      align-items: start;
+      display: grid;
+      gap: 28px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 820px) {
+      .editorial-grid {
+        grid-template-columns: 360px 1fr;
+        gap: 32px;
+      }
+    }
+
+    /* Hero Pin Preview Card */
+    .pin-showcase {
+      background: var(--card-white);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      box-shadow: var(--shadow-soft);
+      margin: 0 auto;
+      max-width: 380px;
+      overflow: hidden;
+      padding: 14px;
+      width: 100%;
+    }
+
+    @media (min-width: 820px) {
+      .pin-showcase {
+        position: sticky;
+        top: 24px;
+      }
+    }
+
+    .pin-frame {
+      aspect-ratio: 2 / 3;
+      background-color: #EFECE4;
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+    }
+
+    .pin-frame img {
+      display: block;
+      height: 100%;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .pin-fallback {
+      align-items: center;
+      color: var(--text-muted);
+      display: none;
+      flex-direction: column;
+      font-size: 0.85rem;
+      height: 100%;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .pin-caption {
+      align-items: center;
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 4px 2px;
+    }
+
+    .pin-caption span {
+      color: var(--text-muted);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .jump-link {
+      color: var(--navy-accent);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    /* Product Cards Column */
+    .pieces-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .piece-card {
+      background: var(--card-white);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 20px 22px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .piece-card:hover {
+      box-shadow: 0 14px 30px rgba(20, 20, 20, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .piece-top {
+      align-items: center;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .piece-tag {
+      color: var(--navy-accent);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .piece-category {
+      background: var(--bg-ivory);
+      border-radius: 999px;
+      color: var(--text-muted);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      text-transform: uppercase;
+    }
+
+    .piece-name {
+      color: var(--ink-black);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.24rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .piece-desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .shop-btn {
+      align-items: center;
+      background-color: var(--navy-accent);
+      border-radius: 12px;
+      color: #FFFFFF;
+      display: inline-flex;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      justify-content: center;
+      letter-spacing: 0.09em;
+      margin-top: 2px;
+      padding: 13px 20px;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+      width: 100%;
+    }
+
+    .shop-btn:hover {
+      background-color: var(--navy-hover);
+    }
+
+    .shop-btn:active {
+      transform: scale(0.99);
+    }
+
+    /* Footer */
+    .page-footer {
+      border-top: 1px solid var(--border-soft);
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      margin-top: 44px;
+      padding-top: 22px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      color: var(--ink-black);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="disclosure-bar">
+    As an Amazon Associate, I earn from qualifying purchases. #ad
+  </div>
+
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">Curated Casual Chic &bull; Outfit Edit</p>
+      <h1 class="main-title">Shop The Look</h1>
+      <p class="sub-title">The Effortless Navy &amp; Cream Chic</p>
+    </header>
+
+    <section class="editorial-grid" aria-label="Outfit Breakdown">
+      <!-- Left: Pinterest Pin Visual Reference -->
+      <aside class="pin-showcase">
+        <div class="pin-frame">
+          <img
+            src="navy-cream-outfit-pin.jpg"
+            alt="Shop the Look editorial outfit graphic featuring a navy floral lace camisole, cream wide-leg jeans, white strappy flat sandals, and a gold mesh bracelet watch"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="pin-fallback">
+            <strong>Outfit Visual Preview</strong>
+            <span>Upload your Pin image as <code>navy-cream-outfit-pin.jpg</code> in the same repository folder.</span>
+          </div>
+        </div>
+        <div class="pin-caption">
+          <span>4-Piece Capsule Look</span>
+          <a href="#outfit-pieces" class="jump-link">Shop Pieces &darr;</a>
+        </div>
+      </aside>
+
+      <!-- Right: 4 Affiliate Product Cards -->
+      <div class="pieces-list" id="outfit-pieces">
+
+        <!-- Piece 01 -->
+        <article class="piece-card">
+          <div class="piece-top">
+            <span class="piece-tag">01 / Navy Lace Camisole</span>
+            <span class="piece-category">Top</span>
+          </div>
+          <h2 class="piece-name">Navy Blue Floral Lace Trim Spaghetti Strap Camisole Top</h2>
+          <p class="piece-desc">Delicate scalloped V-neck floral lace bodice with slim spaghetti straps for an effortless, feminine silhouette.</p>
+          <a
+            class="shop-btn"
+            href="https://www.amazon.com/gp/product/B0CRRQLG13?smid=ADQRWGK1A469B&th=1&psc=1&linkCode=ll2&tag=arcinfinds20-20&linkId=eedaf755c5ebbb3cc4dd5aceb6af9e7e&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl"
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+          >
+            Shop Piece 01 on Amazon &rarr;
+          </a>
+        </article>
+
+        <!-- Piece 02 -->
+        <article class="piece-card">
+          <div class="piece-top">
+            <span class="piece-tag">02 / Wide-Leg Jeans</span>
+            <span class="piece-category">Bottoms</span>
+          </div>
+          <h2 class="piece-name">Cream White High-Waisted Wide-Leg Stretch Denim Jeans</h2>
+          <p class="piece-desc">High-waisted relaxed wide-leg denim pants in crisp cream white with front patch pocket detailing for everyday comfort.</p>
+          <a
+            class="shop-btn"
+            href="https://www.amazon.com/gp/product/B0F441CQB6?smid=AOY345LA7APSA&th=1&psc=1&linkCode=ll2&tag=arcinfinds20-20&linkId=3be167bdbdd599faf7f51543346bdd56&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl"
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+          >
+            Shop Piece 02 on Amazon &rarr;
+          </a>
+        </article>
+
+        <!-- Piece 03 -->
+        <article class="piece-card">
+          <div class="piece-top">
+            <span class="piece-tag">03 / Strappy Flat Sandals</span>
+            <span class="piece-category">Footwear</span>
+          </div>
+          <h2 class="piece-name">White Criss-Cross Strappy Gladiator Ankle-Strap Flat Sandals</h2>
+          <p class="piece-desc">Minimalist white criss-cross strappy flat sandals with an adjustable ankle strap and warm tan sole.</p>
+          <a
+            class="shop-btn"
+            href="https://www.amazon.com/gp/product/B07SR19ML8?smid=A1DAZLNOI1P6UA&th=1&psc=1&linkCode=ll2&tag=arcinfinds20-20&linkId=ed1869ac72df25bc7ae060e4feb4d997&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl"
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+          >
+            Shop Piece 03 on Amazon &rarr;
+          </a>
+        </article>
+
+        <!-- Piece 04 -->
+        <article class="piece-card">
+          <div class="piece-top">
+            <span class="piece-tag">04 / Gold Wristwatch</span>
+            <span class="piece-category">Accessory</span>
+          </div>
+          <h2 class="piece-name">Nine West Women's Gold-Tone Mesh Bracelet Watch</h2>
+          <p class="piece-desc">Minimalist round two-tone sunray champagne dial paired with a sleek, lightweight gold-tone mesh bracelet strap.</p>
+          <a
+            class="shop-btn"
+            href="https://www.amazon.com/gp/product/B06XDPN2VN?smid=A2XZ7JICGUQ1CX&th=1&linkCode=ll2&tag=arcinfinds20-20&linkId=c64175cb0130c2d41a77ed7d0e710bf2&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl"
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+          >
+            Shop Piece 04 on Amazon &rarr;
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p class="footer-brand">Aesthetic Wardrobe Essentials &bull; Curated Outfit Guide</p>
+      <p>As an Amazon Associate, I earn from qualifying purchases. #ad</p>
+    </footer>
+  </main>
+
+</body>
+</html>
